@@ -4,13 +4,13 @@
 To build:
 
 ```
-$ cd ${HOME}/git/zotero/zotero-build-standalone
+$ cd ${HOME}/git/zotero/zotero-standalone-build
 $ scripts/dir_build
 ```
 
 Resulting Zotero.app is located in
 
-    ${HOME}/git/zotero/zotero-build-standalone/staging
+    ${HOME}/git/zotero/zotero-standalone-build/staging
 
 Config for the build script is located in the ```config.sh``` file in zotero-build-standalone.
 
